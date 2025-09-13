@@ -1,0 +1,70 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Student_master.master.cs" Inherits="online_teaching.Student_master" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style3 {
+            margin-left: 113px;
+            height: 46px;
+            width: 434px;
+        }
+        .auto-style4 {
+            width: 434px;
+            height: 132px;
+        }
+        .auto-style5 {
+            width: 335px;
+        }
+        .auto-style11 {
+            margin-left: 0px;
+        }
+        .auto-style12 {
+            margin-left: 442px;
+        }
+        .auto-style14 {
+            width: 1793px;
+            height: 46px;
+        }
+        .auto-style16 {
+            width: 1301px;
+            height: 46px;
+        }
+        .auto-style17 {
+            width: 1022px;
+            height: 46px;
+        }
+        .auto-style18 {
+            height: 46px;
+        }
+        body{
+            background-color:aquamarine
+        }
+        </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+                                            <table width="100%"border="1" align="center">
+                <tr><td class="auto-style4" align="center"><asp:Image ID="Image1" runat="server" CssClass="auto-style11" ImageAlign="TextTop" ImageUrl="~/logo online.jpeg" Width="228px" Height="203px" /></td>
+                     <td class="auto-style5" align="center"colspan="5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <asp:Label ID="Label1" runat="server" Text=" ONLINE EDUCATION SYSTEM" Width="523px" CssClass="auto-style12" Font-Bold="True" Font-Italic="True" Font-Size="XX-Large" ForeColor="#3333FF" Height="117px"></asp:Label></td></tr>
+                <tr>
+    <td class="auto-style3"><asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/student_home.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#990099">MY ACCOUNT</asp:HyperLink></td>
+    <td class="auto-style17">&nbsp;&nbsp;&nbsp; <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/student_download_file.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#993399">  VIEW PDF DOCUMENT</asp:HyperLink></td>
+    <td  width="20%" class="auto-style18"><asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/student_message.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#990099">SEND RECEIVE MESSAGE</asp:HyperLink></td>
+    <td class="auto-style16"  width="20%"><asp:HyperLink ID="HyperLink5" runat="server" NavigateUrl="~/student_password.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#990099">CHANGE PASSWORD</asp:HyperLink></td>
+    <td class="auto-style14"  width="20%"><asp:HyperLink ID="HyperLink6" runat="server" NavigateUrl="~/Admin_home.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#993399">LOGOUT</asp:HyperLink></td>
+</tr>
+<tr><td colspan="6">
+    </table>
+   
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                               
+            </asp:ContentPlaceHolder> 
+        
+    </form>
+</body>
+</html>

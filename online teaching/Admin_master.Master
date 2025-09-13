@@ -1,0 +1,78 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin_master.Master.cs" Inherits="online_teaching.admin_master" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style3 {
+            width: 292px;
+        }
+        .auto-style4 {
+            width: 292px;
+            height: 61px;
+        }
+        .auto-style5 {
+            width: 399px;
+            height: 61px;
+        }
+        .auto-style11 {
+            margin-left: 0px;
+        }
+        .auto-style12 {
+            margin-left: 465px;
+        }
+        body{
+            background-color:oldlace
+                
+        }
+        .auto-style14 {
+            width: 129px;
+        }
+        table{
+            border:1px solid;
+            border-block-color:brown;
+        }
+        </style>
+</head>
+<body>
+    
+    <form id="form1" runat="server">
+            <table width="100%"border="1" align="center">
+                <tr><td class="auto-style4" align="center"><asp:Image ID="Image1" runat="server" CssClass="auto-style11" ImageAlign="Middle" ImageUrl="~/logo online.jpeg" Width="250px" Height="203px" /></td>
+                     <td class="auto-style5" align="center"colspan="5">&nbsp;<asp:Label ID="Label1" runat="server" Text=" ONLINE EDUCATION SYSTEM" Width="523px" CssClass="auto-style12" Font-Bold="True" Font-Italic="True" Font-Size="XX-Large" ForeColor="#3333FF" Height="117px"></asp:Label></td></tr>
+                <tr>
+    <td class="auto-style3"><asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/Admin_home.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#990099">HOME</asp:HyperLink></td>
+    <td><asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/Admin_registration.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#993399">REGISTRATION</asp:HyperLink></td>
+    <td><asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/Feedback_report.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#990099">FEEDBACK</asp:HyperLink></td>
+    <td><asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/Staff_report.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#990099">STAFF REPORT</asp:HyperLink></td>
+    <td><asp:HyperLink ID="HyperLink5" runat="server" NavigateUrl="~/Admin_login.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#990099">ADMIN</asp:HyperLink></td>
+    <td class="auto-style14"><asp:HyperLink ID="HyperLink6" runat="server" NavigateUrl="~/Admin_contact us.aspx" Font-Bold="True" Font-Italic="True" ForeColor="#993399">CONTACT US</asp:HyperLink></td>
+</tr>
+<tr><td colspan="6">
+    &nbsp;</table>
+    
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        
+           
+        
+        
+        
+        
+        
+                
+            
+
+                
+    </asp:ContentPlaceHolder>
+                    
+                        
+           
+            
+                
+    </form>
+</body>
+</html>
